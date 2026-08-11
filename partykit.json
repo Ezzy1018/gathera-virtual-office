@@ -1,0 +1,4 @@
+{
+  "name": "gather-clone",
+  "main": "party/server.ts"
+}
